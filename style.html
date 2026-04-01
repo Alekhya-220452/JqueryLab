@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Style</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<style>
+.red{color:red;}
+.big{font-size:30px;}
+</style>
+</head>
+<body>
+
+<p id="text">Hello</p>
+
+<button id="css">css()</button>
+<button id="add">addClass()</button>
+<button id="remove">removeClass()</button>
+<button id="toggle">toggleClass()</button>
+<button id="has">hasClass()</button>
+
+<script>
+$("#css").click(()=>$("#text").css("color","blue"));
+$("#add").click(()=>$("#text").addClass("red big"));
+$("#remove").click(()=>$("#text").removeClass("red big"));
+$("#toggle").click(()=>$("#text").toggleClass("red"));
+$("#has").click(()=>alert($("#text").hasClass("red")));
+</script>
+
+</body>
+</html>

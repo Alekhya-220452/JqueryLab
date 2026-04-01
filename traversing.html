@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Traversing</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<div id="parent">
+<p class="child">1</p>
+<p class="child">2</p>
+<p class="child">3</p>
+</div>
+
+<button id="parentBtn">Parent</button>
+<button id="childrenBtn">Children</button>
+<button id="siblingsBtn">Siblings</button>
+
+<script>
+$("#parentBtn").click(()=>$(".child").parent().css("background","yellow"));
+$("#childrenBtn").click(()=>$("#parent").children().css("color","red"));
+$("#siblingsBtn").click(()=>$(".child").siblings().css("font-size","25px"));
+
+// filtering
+$(".child").first().css("color","blue");
+$(".child").last().css("color","green");
+$(".child").eq(1).css("background","pink");
+</script>
+
+</body>
+</html>

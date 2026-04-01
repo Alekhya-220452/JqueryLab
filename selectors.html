@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Selectors</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2 id="title">Heading</h2>
+
+<div class="box">
+<p class="para">Para 1</p>
+<p class="para">Para 2</p>
+<p class="para">Para 3</p>
+</div>
+
+<input type="text" name="user" value="test">
+
+<button id="run">Run Selectors</button>
+
+<script>
+$("#run").click(function(){
+
+    // Basic
+    $("p").css("color","blue");
+    $("#title").hide();
+    $(".para").fadeOut();
+
+    // Hierarchy
+    $("div p").css("background","yellow");
+    $("div > p").css("border","2px solid red");
+
+    // Filter
+    $("p:first").show().css("color","red");
+    $("p:last").show().css("color","green");
+    $("p:eq(1)").show().css("font-size","25px");
+    $("p:even").show().css("background","pink");
+    $("p:odd").show().css("background","lightblue");
+    $("p:not(:first)").show();
+
+    // Attribute
+    $("[name]").css("border","2px solid black");
+    $("[name=user]").val("changed");
+    $("[name^=us]").css("background","lightgreen");
+    $("[name$=er]").css("color","purple");
+    $("[name*=se]").css("font-weight","bold");
+
+});
+</script>
+
+</body>
+</html>

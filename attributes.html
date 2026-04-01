@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Attributes</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<img id="img" src="https://via.placeholder.com/100">
+
+<input type="text" id="input" value="Hello">
+<input type="checkbox" id="check">
+
+<button id="attr">attr()</button>
+<button id="remove">removeAttr()</button>
+<button id="prop">prop()</button>
+<button id="val">val()</button>
+
+<script>
+$("#attr").click(function(){
+    $("#img").attr("src","https://via.placeholder.com/200");
+});
+
+$("#remove").click(function(){
+    $("#img").removeAttr("src");
+});
+
+$("#prop").click(function(){
+    $("#check").prop("checked", true);
+});
+
+$("#val").click(function(){
+    alert($("#input").val());
+});
+</script>
+
+</body>
+</html>

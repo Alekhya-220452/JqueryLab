@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<button id="btn">Click Me</button>
+<input type="text" id="key">
+
+<form id="form">
+<input type="text">
+<button type="submit">Submit</button>
+</form>
+
+<script>
+// Mouse
+$("#btn").click(()=>alert("click"));
+$("#btn").dblclick(()=>alert("double click"));
+$("#btn").mouseenter(()=>console.log("enter"));
+$("#btn").mouseleave(()=>console.log("leave"));
+$("#btn").hover(()=>console.log("hover"));
+$("#btn").mousedown(()=>console.log("down"));
+$("#btn").mouseup(()=>console.log("up"));
+
+// Keyboard
+$("#key").keypress(()=>console.log("keypress"));
+$("#key").keydown(()=>console.log("keydown"));
+$("#key").keyup(()=>console.log("keyup"));
+
+// Form
+$("#form").submit(function(e){
+e.preventDefault();
+alert("submitted");
+});
+$("#key").focus(()=>console.log("focus"));
+$("#key").blur(()=>console.log("blur"));
+$("#key").change(()=>console.log("changed"));
+
+// on/off
+$("#btn").on("click",()=>console.log("on click"));
+$("#btn").off("click");
+
+</script>
+
+</body>
+</html>
